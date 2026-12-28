@@ -2,6 +2,7 @@
 import React, { useState } from "react";
 
 function App() {
+  
   const [courses, setCourses] = useState([
     { id: 1, name: "Java Programming", seats: 3 },
     { id: 2, name: "React JS", seats: 0 },
